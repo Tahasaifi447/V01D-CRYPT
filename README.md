@@ -31,7 +31,7 @@ Copy and paste the following commands to install and run the tool directly:
 ```bash
 pkg update && pkg upgrade -y
 pkg install python git -y
-git clone [https://github.com/Tahasaifi447/V01D-CRYPT.git](https://github.com/Tahasaifi447/V01D-CRYPT.git)
+git clone https://github.com/Tahasaifi447/V01D-CRYPT.git
 cd V01D-CRYPT
 python v01d.py
 ```
